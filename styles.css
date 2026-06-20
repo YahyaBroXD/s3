@@ -1,0 +1,56 @@
+@import url('https://googleapis.com');
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: antiquewhite;
+}
+nav{
+    background-color: rgb(0, 162, 255);
+    padding: 40px;
+    display: 
+}
+nav a{
+    color: brown;
+    padding-right: 20px;
+    display: inline;
+}
+.sector h1{
+    text-align: center;
+}
+section .topb{
+    background-color: #0f766e;
+    border-radius: 50px;
+    padding: 14px 25px;
+    text-align: center;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+footer{
+    background-color: #002;
+    padding: 10px;
+    margin-top: 20px;
+}
+footer h3{
+    color: #fff;
+    text-align: center;
+}
+
+section .btn{
+    color: aliceblue;
+    background-color: cadetblue;
+    border-radius: 15px;
+    padding: 14px 18px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+form input,textarea{
+    margin-bottom: 15px;
+    margin-top: 15px;
+    display: flex;
+    width: 100%;
+    height: 30px;
+    border-radius: 5px;
+}
+nav a:hover{
+    text-decoration: underline ;
+}
